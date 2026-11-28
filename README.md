@@ -4,17 +4,17 @@ KPI Dashboard connects to a small business's accounting data and shows the finan
 
 ## Who it's for
 
-Finance teams at small businesses: owners who handle their own books, bookkeepers, finance managers, and outside accountants who look after a few clients.
+Finance analysts and finance managers at small businesses.
 
 ## The problem
 
-The numbers are already in the accounting system, but getting a clear picture takes work. People export reports, paste them into spreadsheets, and compare this week with last week by eye. That takes hours, and important changes, like a jump in overdue invoices or a drop in cash, are easy to miss until they become a problem.
+The numbers are already in the accounting system, but getting a clear picture takes work. People export reports, paste them into spreadsheets, and compare this week with last week by eye. Preparing a weekly view of what changed means checking several reports by hand, and important changes, like a jump in overdue invoices or a drop in cash, are easy to miss until they become a problem.
 
 ## What it does
 
 - Connects to the business's accounting system (read-only).
 - Calculates key KPIs such as revenue, expenses, gross margin, cash balance, accounts receivable, and accounts payable.
-- Shows them on a single dashboard that updates automatically.
+- Shows them on a single dashboard.
 
 ## First feature: weekly "Top 3 changes" panel
 
@@ -36,5 +36,5 @@ Each week, the dashboard shows the three KPIs that changed the most compared wit
 - Custom KPI builders or custom report designers
 - Payroll, tax filing, or invoicing
 - Large companies with multiple entities or currencies
-- Support for every accounting system (we'll start with one or two)
+- Support for more than one accounting system
 - A mobile app
