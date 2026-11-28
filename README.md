@@ -22,21 +22,18 @@ Each week, the dashboard shows the three KPIs that changed the most compared wit
 
 - The KPI name and its current value
 - How much it changed, in amount and percentage
-- A one-line explanation of what drove the change (for example, "Two large invoices from Client A are now overdue")
 
 The goal is that someone can open the dashboard on Monday morning and know in under a minute what needs their attention.
 
 ## How we'll measure success
 
-- **Weekly use:** at least 60% of connected businesses open the panel each week.
-- **Time saved:** users report spending less time on weekly reporting (target: at least 1 hour saved per week).
-- **Usefulness:** at least 70% of "Top 3 changes" items are marked as useful by users.
-- **Accuracy:** KPI values match the accounting system in 100% of spot checks.
-- **Retention:** at least 80% of businesses that connect are still active after 8 weeks.
+- Share of weekly active analysts who open the panel
+- KPI values in the panel match their KPI tiles
 
 ## Out of scope (for now)
 
 - Writing or changing data in the accounting system
+- AI-written text, such as explanations of why a KPI changed
 - Budgeting, forecasting, or scenario planning
 - Custom KPI builders or custom report designers
 - Payroll, tax filing, or invoicing
