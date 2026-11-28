@@ -8,7 +8,7 @@ Finance analysts and finance managers at small businesses.
 
 ## The problem
 
-The numbers are already in the accounting system, but getting a clear picture takes work. People export reports, paste them into spreadsheets, and compare this week with last week by eye. Preparing a weekly view of what changed means checking several reports by hand, and important changes, like a jump in overdue invoices or a drop in cash, are easy to miss until they become a problem.
+The numbers are already in the accounting system, but getting a clear picture takes work. Preparing a weekly view of what changed means checking several reports by hand, and important changes, like a jump in overdue invoices or a drop in cash, are easy to miss until they become a problem.
 
 ## What it does
 
