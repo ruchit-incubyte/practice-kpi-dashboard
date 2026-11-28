@@ -23,8 +23,6 @@ Each week, the dashboard shows the three KPIs that changed the most compared wit
 - The KPI name and its current value
 - How much it changed, in amount and percentage
 
-The goal is that someone can open the dashboard on Monday morning and know in under a minute what needs their attention.
-
 ## How we'll measure success
 
 - Share of weekly active analysts who open the panel
