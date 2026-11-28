@@ -23,10 +23,12 @@ Each week, the dashboard shows the three KPIs that changed the most compared wit
 - The KPI name and its current value
 - How much it changed, in amount and percentage
 
-## How we'll measure success
+## How we measure success
 
-- Share of weekly active analysts who open the panel
-- KPI values in the panel match their KPI tiles
+- North Star: weekly briefings shared from the dashboard
+- Supporting metric: share of weekly active analysts who open the panel
+- Guardrail 1: KPI values in the panel match their KPI tiles (no mismatches)
+- Guardrail 2: share of shared briefings that the recipient opens
 
 ## Out of scope (for now)
 
